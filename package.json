@@ -14,7 +14,7 @@
         "gulp-csso": "^1.0.0",
         "gulp-file-include": "^1.0.0",
         "gulp-gh-pages": "^0.5.4",
-        "gulp-imagemin": "^3.0.3",
+        "gulp-imagemin": "^9.2.0",
         "gulp-js-import": "^1.0.6",
         "gulp-minify-html": "^1.0.6",
         "gulp-notify": "^2.2.0",
